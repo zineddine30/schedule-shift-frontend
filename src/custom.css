@@ -1,0 +1,72 @@
+/* Custom styles for collapsed profiles sidebar */
+
+#profiles-sidebar.profiles-collapsed {
+  width: 3.25rem;
+  max-width: 3.25rem;
+  min-width: 3.25rem;
+  overflow: visible;
+  border-left: 1px solid rgba(226,232,240,1);
+}
+
+@media (min-width: 1024px) {
+  #profiles-sidebar.profiles-collapsed {
+    position: fixed;
+    right: 1rem;
+    top: 5rem;
+    height: calc(100vh - 6rem);
+    z-index: 40;
+    background: rgba(255,255,255,0.98);
+    box-shadow: 0 18px 45px rgba(15,23,42,0.08);
+    border-radius: 1rem;
+  }
+
+  #scheduler-wrapper.profiles-collapsed-active {
+    padding-right: 4.5rem;
+  }
+}
+
+#profiles-sidebar.profiles-collapsed .collapse-content {
+  display: none;
+}
+
+#profiles-sidebar.profiles-collapsed > .bg-white {
+  height: 100%;
+  width: 100%;
+  min-height: 6rem;
+  padding: 0.5rem 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#profiles-sidebar.profiles-collapsed .flex.items-center.justify-between.mb-4 h2 {
+  display: none;
+}
+
+#profiles-sidebar.profiles-collapsed .header-actions {
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#profiles-sidebar.profiles-collapsed .header-actions > :not(.toggle-button) {
+  display: none;
+}
+
+#profiles-sidebar.profiles-collapsed .header-actions .toggle-button {
+  transform: rotate(90deg);
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  border: 1px solid rgba(226,232,240,1);
+}
+
+.collapse-content { transition: max-height 0.2s ease; }
+.collapse-content.collapsed { max-height: 0; overflow: hidden; }

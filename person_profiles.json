@@ -1,0 +1,60 @@
+{
+  "profiles": [
+    {
+      "id": "1",
+      "first_name": "Abdellatif",
+      "last_name": "Zineddine",
+      "rank": "Senior Manager",
+      "position": "Project Lead"
+    },
+    {
+      "id": "2",
+      "first_name": "Sarah",
+      "last_name": "Johnson",
+      "rank": "Middle Manager",
+      "position": "Team Lead"
+    },
+    {
+      "id": "3",
+      "first_name": "Ahmed",
+      "last_name": "Hassan",
+      "rank": "Senior Manager",
+      "position": "Senior Developer"
+    },
+    {
+      "id": "4",
+      "first_name": "Mona",
+      "last_name": "El-Sayed",
+      "rank": "Junior Manager",
+      "position": "QA Lead"
+    },
+    {
+      "id": "5",
+      "first_name": "Laila",
+      "last_name": "Farid",
+      "rank": "Project Coordinator",
+      "position": "Operations"
+    },
+    {
+      "id": "6",
+      "first_name": "Omar",
+      "last_name": "Dawood",
+      "rank": "Senior Developer",
+      "position": "Frontend Engineer"
+    },
+    {
+      "id": "7",
+      "first_name": "Nadia",
+      "last_name": "Khalil",
+      "rank": "Middle Manager",
+      "position": "Business Analyst"
+    },
+    {
+      "id": "8",
+      "first_name": "Youssef",
+      "last_name": "Amir",
+      "rank": "Human Resources",
+      "position": "HR Specialist"
+    }
+  ]
+}
